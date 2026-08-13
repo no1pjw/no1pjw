@@ -25,17 +25,16 @@
 
 ## 💼 Experience & Activities
 
-- **PNU CS Lab** — Undergraduate Researcher *(2025.08 – 2026.04)*
+- **PNU CSLab** — Undergraduate Researcher *(2025.08 – 2026.05)*
   - 부산대학교 컴퓨터공학과 학부연구생
   - 시스템 및 보안 분야 연구 수행
 
-- **WhiteHat School 3rd Cohort** — Trainee *(2025.03 – 2025.09)*
+- **WhiteHat School 3rd** — Trainee *(2025.03 – 2025.09)*
   - 취약점 분석 및 정보보안 교육 과정 수료
   - **WHS/VnoV KVE-2025-0536** 취약점 제보
 
-- **Best of the Best 15th** — Vulnerability Analysis Track *(2026.07 – 2027.03)*
+- **Best of the Best 15th** — Vulnerability Analysis Track *(2026.07 – 2027.02)*
   - 취약점 분석 트랙 교육생
-  - 소프트웨어 취약점 분석 및 보안 연구 수행
 
 
 <br />
