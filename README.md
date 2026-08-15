@@ -11,7 +11,6 @@
 - **Email:** [no1pjw1104@gmail.com](mailto:no1pjw1104@gmail.com)
 - **GitHub:** [github.com/no1pjw](https://github.com/no1pjw)
 - **Tech Blog:** [garden1104.tistory.com](https://garden1104.tistory.com/)
-- **Instagram:** [@garden_1104](https://www.instagram.com/garden_1104/)
 
 <br />
 
