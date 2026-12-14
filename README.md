@@ -1,7 +1,6 @@
 ## 🙋‍♂️ About Me
 
 - I aspire to become a **Vulnerability Analysis Expert**.
-- I enjoy listening to music.
 
 <br />
 
